@@ -3,7 +3,7 @@
 	<img src="https://raw.githubusercontent.com/swish369/swish369/main/assets/coding.gif" alt="Coding GIF" width="400">
 
   <p>
-    I'm a Java Full-Stack Developer with 7+ years of experience building scalable backend systems, 
+    I'm a Java Full-Stack Developer with 8+ years of experience building scalable backend systems, 
     microservices, and full-stack web applications. I love solving real problems through clean, 
     performant code and continuously learning new technologies.
   </p>
@@ -79,7 +79,7 @@
 ## 📫 Contact
 
 - 📧 Email: **swathiamaravadhi369@gmail.com**
-- 🔗 LinkedIn: **https://www.linkedin.com/in/swathireddy369/**
+- 🔗 LinkedIn: **https://www.linkedin.com/in/swathi-amaravadi3693/**
 
 ---
 
