@@ -1,6 +1,4 @@
----
-glean_provenance: {"generation_id":"c1b1a4459b224dd9ab8803cdcba16a8d.1","generated_at":"2026-12-25T21:17:15Z","model":"Glean Assistant 575.88"}
----
+
 <div align="center">
 
 <img src="https://github.com/swathireddy369.png" width="120" alt="Swathi Amaravadi"/>
