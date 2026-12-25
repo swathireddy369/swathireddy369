@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/swathireddy369.png" width="120" alt="Swathi Amaravadi"/>
+<!-- <img src="https://github.com/swathireddy369.png" width="120" alt="Swathi Amaravadi"/> -->
 
 # Hi, I'm Swathi Amaravadi 👋
 
